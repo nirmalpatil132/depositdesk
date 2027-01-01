@@ -8,7 +8,7 @@ Inspired by Smart India Hackathon 2026 problem statement **SIH26265** (AICTE):
 not an official SIH entry.
 
 ## Problem
-Institutions submit security deposits and FDRs to a regulator. Tracking them by hand causes missed maturity dates, slow verification and delayed refunds,.
+Institutions submit security deposits and FDRs to a regulator. Tracking them by hand causes missed maturity dates, slow verification and delayed refunds, I have reworded the problem statement.
 
 ## MVP scope
 - Institutions submit deposit/FDR details and upload the receipt
